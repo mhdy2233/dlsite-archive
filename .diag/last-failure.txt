@@ -1,66 +1,57 @@
-run: 46507985195  Mon Nov 30 20:46:18 UTC 2026
+run: 47592549260  Sun Dec  6 01:31:34 UTC 2026
 
 ===== archive.log =====
 [scrape] [game] already archived: 26382 works
 [vpn] netns dlsitevpn up (10.201.0.1 <-> 10.201.0.2, nat via eth0)
-[vpn] 40 JP candidates, trying up to 25
-[vpn] trying 182.21.103.60:992 tcp ping=2ms
-[vpn]   connected: 187.15.135.39 Tokyo AS137409 GSL Networks Pty LTD
-[scrape] egress [netns]: 187.15.135.39 Tokyo
-[scrape] page 1/1223: 30 ids, 30 new (total 30)
-[scrape] page 2/1223: 30 ids, 30 new (total 60)
-[scrape] [game] 50 ids to fetch
-[scrape]   RJ01783973 ok  cdn (2.3s) 【2本セット!!】孕ませ女体化(異種姦)～「オークの苗床」編&「ゴブリン種づ
-[scrape]   RJ01783262 ok  cdn (65.0s) ナックルハーレムVR ～勝つたびにご褒美エッチ～
-[scrape]   RJ01782194 ok  cdn (128.6s) 色仕掛け部活シリーズ5本セット5
-[scrape]   RJ01781969 ok  cdn (2.3s) 飛んでいったスカートを取りに行ったらエロガキに・・・
-[scrape]   RJ01781738 FAIL no nuxt payload
-[scrape]   RJ01779301 ok  cdn (2.4s) はなたれは、なでられたくない
-[scrape]   RJ01768721 ok  cdn (7.1s) 海風が吹くところで
-[scrape]   RJ01768197 FAIL no nuxt payload
-[scrape]   RJ01765644 ok  cdn (64.4s) DOT-STRIKER_TRI-FORM
-[scrape]   RJ01763453 ok  cdn (3.1s) 混沌の魔窟殿1+2～混沌の魔窟セット～
-[scrape]   RJ01760136 ok  cdn (7.3s) 【2026年12月28日23:59迄限定特典】スマホでH 『ド田舎兄妹』あす
-[scrape]   RJ01752782 FAIL no nuxt payload
-[scrape]   RJ01752394 ok  cdn (2.3s) なぎさと～カップル限定過激ミッションコンテスト編+寝取り編～
-[scrape]   RJ01745681 ok  cdn (65.0s) 森の集落の少女サニア
-[scrape]   RJ01720363 ok  cdn (17.7s) マナーランド～豚の自由を謳う行進曲～
-[scrape]   RJ01701420 ok  cdn (2.9s) Sanctas_Vorans・聖乙女タチヲ喰ラウモノ
-[scrape]   RJ01783257 ok  cdn (7.6s) 海外移住シミュレーション
-[scrape]   RJ01783250 FAIL short page
-[scrape]   RJ01783203 ok  cdn (68.9s) 寿司職人シミュレーション
-[scrape]   RJ01783136 ok  cdn (65.3s) PAXSOMNIA
-[scrape]   RJ01782921 ok  cdn (2.1s) 【VR】公衆トイレ観察ゲームVR版
-[scrape]   RJ01782166 ok  cdn (2.4s) その日も雨でした。～最愛の妻の不倫～
-[scrape]   RJ01775263 ok  cdn (63.9s) イノセントブルマーズR+
-[scrape]   RJ01732075 ok  cdn (63.7s) 【逆レ○プ】逆レ○プ部へようこそ【格闘ゲーム】
-[scrape]   RJ01526713 ok  cdn (64.7s) 阿武隈幻桃記
-[scrape]   RJ01782445 ok  cdn (8.0s) 墨戯三國志
-[scrape]   RJ01780044 ok  cdn (69.8s) 花水温泉学園～カップルをぶっ潰せ
-[scrape]   RJ01778513 FAIL no nuxt payload
-[scrape]   RJ01776549 ok  cdn (2.0s) 【甘々 or 嫌々】コス×ハメ ～推しレイヤーを接写&ハメ撮りシミュレーショ
-[scrape]   RJ01772300 ok  cdn (7.2s) シスバト！！
-[scrape]   RJ01771359 FAIL no nuxt payload
-[scrape]   RJ01665747 ok  cdn (64.0s) インさんとおしりいじり+
-[scrape]   RJ01782299 ok  cdn (35.2s) ▶種付けおじさんで白黒魔法使いを調査する
-[scrape]   RJ01782119 ok  cdn (2.9s) ミルク監禁編
-[scrape]   RJ01781837 ok  cdn (7.8s) 射命丸文淫魔の城潜入取材！
-[scrape]   RJ01781831 ok  cdn (7.3s) ▶種付けおじさんで紅白巫女を調査する
-[scrape]   RJ01781967 ok  cdn (2.6s) 旦那様大好き優菜さん・えも！【支援版】
-[scrape]   RJ01781854 ok  cdn (2.4s) 水鉄砲バトル！
-[scrape]   RJ01781315 ok  cdn (3.1s) ROADKNOT
-[scrape]   RJ01781077 FAIL no nuxt payload
-[scrape]   RJ01776383 FAIL no nuxt payload
-[scrape]   RJ01766936 ok  cdn (7.9s) 12式自動人形
-[scrape]   RJ01766322 ok  cdn (2.8s) 出たいのに!!腰が止まらない部屋 -電脳少女編-
-[scrape]   RJ01739704 FAIL no nuxt payload
-[scrape]   RJ01378665 ok  cdn (2.9s) ゆめぽと
-[scrape]   RJ01781842 FAIL short page
-[scrape]   RJ01781119 ok  cdn (129.2s) ホシノネガイ 幼性さんと星の救世主
-[scrape]   RJ01781117 ok  cdn (7.8s) 新人インキュバスくんはカフェをがんばる。
-[scrape]   RJ01780997 ok  cdn (2.3s) 妹に気づかれないように
-[scrape]   RJ01779804 ok  cdn (7.8s) ツモッタル つもつもリーチ大麻雀
-[scrape] [game] done: 40 ok / 10 failed, total 26422
+[vpn] 43 JP candidates, trying up to 25
+[vpn] trying 118.241.179.243:1839 tcp ping=2ms
+[vpn]   openvpn exited
+[vpn] trying 114.16.232.218:1563 tcp ping=3ms
+[vpn]   openvpn exited
+[vpn] trying 60.119.210.134:1958 tcp ping=3ms
+[vpn]   openvpn exited
+[vpn] trying 42.124.42.81:1726 tcp ping=3ms
+[vpn]   openvpn exited
+[vpn] trying 220.57.96.201:1946 tcp ping=3ms
+[vpn]   openvpn exited
+[vpn] trying 119.228.34.126:1502 tcp ping=3ms
+[vpn]   connected: 119.228.34.126 Hikiso AS17511 OPTAGE Inc.
+[scrape] egress [netns]: 119.228.34.126 Hikiso
+[scrape] page 1/1225: 30 ids, 30 new (total 30)
+[scrape] page 2: no ids (blocked or end)
+[scrape] page 3: no ids (blocked or end)
+[scrape] [game] 30 ids to fetch
+[scrape]   RJ01557658 FAIL short page
+[scrape]   RJ01789381 FAIL short page
+[scrape]   RJ01786164 ok  cdn (57.5s) 戦隊ピンクは絶対に口を割らない。
+[scrape]   RJ01782370 FAIL short page
+[scrape]   RJ01782210 ok  cdn (47.6s) 大鉄棒 パンツまで脱がされちゃった！?
+[scrape]   RJ01781316 FAIL short page
+[scrape]   RJ01778536 FAIL short page
+[scrape]   RJ01555449 FAIL short page
+[scrape]   RJ01162063 FAIL short page
+[scrape]   RJ01786939 ok  cdn (38.8s) おさわり絶頂開発電車 〜声を出せない満員車内で尻コキぶっかけ〜
+[scrape]   RJ01779431 FAIL short page
+[scrape]   RJ01778063 FAIL short page
+[scrape]   RJ01787732 FAIL short page
+[scrape]   RJ01785420 ok  cdn (23.8s) 優しい妹の調教撮影記録
+[scrape]   RJ01784871 FAIL short page
+[scrape]   RJ01784605 FAIL short page
+[scrape]   RJ01783433 ok  cdn (71.7s) 娘とお父さん
+[scrape]   RJ01781115 FAIL short page
+[scrape]   RJ01779516 FAIL short page
+[scrape]   RJ01777424 FAIL short page
+[scrape]   RJ01773277 FAIL short page
+[scrape]   RJ01770495 FAIL short page
+[scrape]   RJ01761691 ok  cdn (18.3s) 人妻アプリ
+[scrape]   RJ01761034 ok  cdn (62.2s) 修道女ソフィーと魔女の呪い - Append -
+[scrape]   RJ01755533 FAIL short page
+[scrape]   RJ01745797 ok  cdn (56.4s) どのルートを通っても甘々ボイスの彼女たちにヌかされまくる七日間
+[scrape]   RJ01740092 FAIL short page
+[scrape]   RJ01738837 FAIL short page
+[scrape]   RJ01736730 FAIL short page
+[scrape]   RJ01726903 FAIL short page
+[scrape] [game] done: 8 ok / 22 failed, total 26390
 [vpn] netns removed
 [scrape] tunnel down
 
@@ -70,41 +61,41 @@ run: 46507985195  Mon Nov 30 20:46:18 UTC 2026
 Device "tun0" does not exist.
 
 ===== openvpn =====
-2026-11-30 20:37:47 Note: cipher 'AES-128-CBC' in --data-ciphers is not supported by ovpn-dco, disabling data channel offload.
-2026-11-30 20:37:47 NOTE: --mute triggered...
-2026-11-30 20:37:47 5 variation(s) on previous 5 message(s) suppressed by --mute
-2026-11-30 20:37:47 Socket Buffers: R=[131072->131072] S=[16384->16384]
-2026-11-30 20:37:47 Attempting to establish TCP connection with [AF_INET]182.21.103.60:992
-2026-11-30 20:37:47 NOTE: --mute triggered...
-2026-11-30 20:37:48 3 variation(s) on previous 5 message(s) suppressed by --mute
-2026-11-30 20:37:48 TLS: Initial packet from [AF_INET]182.21.103.60:992, sid=f89f95d5 91514653
-2026-11-30 20:37:48 NOTE: --mute triggered...
-2026-11-30 20:37:48 5 variation(s) on previous 5 message(s) suppressed by --mute
-2026-11-30 20:37:48 [opengw.net] Peer Connection Initiated with [AF_INET]182.21.103.60:992
-2026-11-30 20:37:48 TLS: move_session: dest=TM_ACTIVE src=TM_INITIAL reinit_src=1
-2026-11-30 20:37:48 NOTE: --mute triggered...
-2026-11-30 20:37:49 1 variation(s) on previous 5 message(s) suppressed by --mute
-2026-11-30 20:37:49 SENT CONTROL [opengw.net]: 'PUSH_REQUEST' (status=1)
-2026-11-30 20:37:49 NOTE: --mute triggered...
-2026-11-30 20:37:49 3 variation(s) on previous 5 message(s) suppressed by --mute
-2026-11-30 20:37:49 WARNING: You have specified redirect-gateway and redirect-private at the same time (or the same option multiple times). This is not well supported and may lead to unexpected results
-2026-11-30 20:37:49 OPTIONS IMPORT: --ifconfig/up options modified
-2026-11-30 20:37:49 NOTE: --mute triggered...
-2026-11-30 20:37:49 2 variation(s) on previous 5 message(s) suppressed by --mute
-2026-11-30 20:37:49 Using peer cipher 'AES-128-CBC'
-2026-11-30 20:37:49 net_route_v4_best_gw query: dst 0.0.0.0
-2026-11-30 20:37:49 NOTE: --mute triggered...
-2026-11-30 20:37:49 12 variation(s) on previous 5 message(s) suppressed by --mute
-2026-11-30 20:37:49 Data Channel: cipher 'AES-128-CBC', auth 'SHA1'
-2026-11-30 20:37:49 NOTE: --mute triggered...
-2026-11-30 20:46:15 1 variation(s) on previous 5 message(s) suppressed by --mute
-2026-11-30 20:46:15 event_wait : Interrupted system call (fd=-1,code=4)
-2026-11-30 20:46:15 net_route_v4_del: 182.21.103.60/32 via 10.201.0.1 dev [NULL] table 0 metric -1
-2026-11-30 20:46:15 NOTE: --mute triggered...
-2026-11-30 20:46:15 2 variation(s) on previous 5 message(s) suppressed by --mute
-2026-11-30 20:46:15 Closing tun/tap interface
-2026-11-30 20:46:15 net_addr_ptp_v4_del: 10.211.5.201 dev tun0
-2026-11-30 20:46:15 NOTE: --mute triggered...
+2026-12-06 01:22:49 Note: cipher 'AES-128-CBC' in --data-ciphers is not supported by ovpn-dco, disabling data channel offload.
+2026-12-06 01:22:49 NOTE: --mute triggered...
+2026-12-06 01:22:49 5 variation(s) on previous 5 message(s) suppressed by --mute
+2026-12-06 01:22:49 Socket Buffers: R=[131072->131072] S=[16384->16384]
+2026-12-06 01:22:49 Attempting to establish TCP connection with [AF_INET]119.228.34.126:1502
+2026-12-06 01:22:50 NOTE: --mute triggered...
+2026-12-06 01:22:51 3 variation(s) on previous 5 message(s) suppressed by --mute
+2026-12-06 01:22:51 TLS: Initial packet from [AF_INET]119.228.34.126:1502, sid=b08c53b0 c7acbaed
+2026-12-06 01:22:52 NOTE: --mute triggered...
+2026-12-06 01:22:52 5 variation(s) on previous 5 message(s) suppressed by --mute
+2026-12-06 01:22:52 [opengw.net] Peer Connection Initiated with [AF_INET]119.228.34.126:1502
+2026-12-06 01:22:52 TLS: move_session: dest=TM_ACTIVE src=TM_INITIAL reinit_src=1
+2026-12-06 01:22:52 NOTE: --mute triggered...
+2026-12-06 01:22:53 1 variation(s) on previous 5 message(s) suppressed by --mute
+2026-12-06 01:22:53 SENT CONTROL [opengw.net]: 'PUSH_REQUEST' (status=1)
+2026-12-06 01:22:53 NOTE: --mute triggered...
+2026-12-06 01:22:53 3 variation(s) on previous 5 message(s) suppressed by --mute
+2026-12-06 01:22:53 WARNING: You have specified redirect-gateway and redirect-private at the same time (or the same option multiple times). This is not well supported and may lead to unexpected results
+2026-12-06 01:22:53 OPTIONS IMPORT: --ifconfig/up options modified
+2026-12-06 01:22:53 NOTE: --mute triggered...
+2026-12-06 01:22:53 2 variation(s) on previous 5 message(s) suppressed by --mute
+2026-12-06 01:22:53 Using peer cipher 'AES-128-CBC'
+2026-12-06 01:22:53 net_route_v4_best_gw query: dst 0.0.0.0
+2026-12-06 01:22:53 NOTE: --mute triggered...
+2026-12-06 01:22:53 12 variation(s) on previous 5 message(s) suppressed by --mute
+2026-12-06 01:22:53 Data Channel: cipher 'AES-128-CBC', auth 'SHA1'
+2026-12-06 01:22:53 NOTE: --mute triggered...
+2026-12-06 01:31:31 1 variation(s) on previous 5 message(s) suppressed by --mute
+2026-12-06 01:31:31 event_wait : Interrupted system call (fd=-1,code=4)
+2026-12-06 01:31:31 net_route_v4_del: 119.228.34.126/32 via 10.201.0.1 dev [NULL] table 0 metric -1
+2026-12-06 01:31:31 NOTE: --mute triggered...
+2026-12-06 01:31:31 2 variation(s) on previous 5 message(s) suppressed by --mute
+2026-12-06 01:31:31 Closing tun/tap interface
+2026-12-06 01:31:31 net_addr_ptp_v4_del: 10.211.1.5 dev tun0
+2026-12-06 01:31:31 NOTE: --mute triggered...
 
 ===== iptables =====
 -P INPUT ACCEPT
@@ -127,4 +118,4 @@ Device "tun0" does not exist.
 -A DOCKER-FORWARD -i docker0 -j ACCEPT
 
 ===== capabilities =====
-crw-rw-rw- 1 root root 10, 200 Nov 30 20:36 /dev/net/tun
+crw-rw-rw- 1 root root 10, 200 Dec  6 01:20 /dev/net/tun

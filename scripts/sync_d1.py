@@ -154,6 +154,7 @@ def main():
 
     ids = []
     statements = []
+    parsed = []
     for cat, path in files:
         try:
             w = json.load(open(path, encoding='utf-8'))
@@ -167,6 +168,7 @@ def main():
             f'INSERT OR REPLACE INTO works ({",".join(COLS)}) VALUES ('
             + ','.join(q(v) for v in row_values(w, cat)) + ');')
         ids.append(wid)
+        parsed.append((cat, w))
 
     if not ids:
         print('sync: nothing usable')
@@ -176,12 +178,59 @@ def main():
     statements.append(
         'INSERT INTO works_fts (rowid, title, title_romaji, circle, tags, body) '
         f'SELECT rowid, title, title_romaji, circle, tags, body FROM works WHERE id IN ({id_list});')
-    statements += [
-        "DELETE FROM stats;",
-        "INSERT INTO stats (cat,kind,name,n) SELECT cat,'total','',count(*) FROM works GROUP BY cat;",
-        "INSERT INTO stats (cat,kind,name,n) SELECT cat,'type',type,count(*) FROM works GROUP BY cat,type;",
-        "INSERT INTO stats (cat,kind,name,n) SELECT cat,'age',age,count(*) FROM works GROUP BY cat,age;",
-    ]
+
+    # ---- stats: a cache table for facet counts.
+    # Never DELETE-then-INSERT: if the insert fails (daily quota) the table ends
+    # up empty and every count on the site silently reads 0. Rebuild only when
+    # it is actually empty, otherwise UPSERT the delta for genuinely new ids.
+    def first(sql):
+        r = d1(sql) or {}
+        res = (r.get('result') or [{}])[0]
+        rows = res.get('results') or []
+        return rows[0] if rows else {}
+
+    existing_n = first('SELECT count(*) n FROM stats').get('n', 0) or 0
+    if not existing_n:
+        print('sync: stats empty -> full rebuild')
+        statements += [
+            "DELETE FROM stats;",
+            "INSERT INTO stats (cat,kind,name,n) SELECT cat,'total','',count(*) FROM works GROUP BY cat;",
+            "INSERT INTO stats (cat,kind,name,n) SELECT cat,'type',type,count(*) FROM works WHERE type IS NOT NULL GROUP BY cat,type;",
+            "INSERT INTO stats (cat,kind,name,n) SELECT cat,'age',age,count(*) FROM works WHERE age IS NOT NULL GROUP BY cat,age;",
+        ]
+    else:
+        pre = first(f'SELECT count(*) n FROM works WHERE id IN ({id_list})').get('n', 0) or 0
+        if pre < len(ids):
+            # some of these are new - figure out which, and bump the counters
+            got = d1(f'SELECT id FROM works WHERE id IN ({id_list})') or {}
+            have = {r['id'] for r in ((got.get('result') or [{}])[0].get('results') or [])}
+            new = [(c, w) for c, w in parsed if w.get('id') not in have]
+            print(f'sync: stats += {len(new)} new works')
+            from collections import Counter
+            tot, typ, age = Counter(), Counter(), Counter()
+            for c, w in new:
+                tot[c] += 1
+                t = w.get('type')
+                if isinstance(t, dict):
+                    t = t.get('name')
+                if t:
+                    typ[(c, t)] += 1
+                if w.get('age'):
+                    age[(c, w['age'])] += 1
+            for c, n in tot.items():
+                statements.append(
+                    f"INSERT INTO stats (cat,kind,name,n) VALUES ({q(c)},'total','',{n}) "
+                    f"ON CONFLICT(cat,kind,name) DO UPDATE SET n = n + {n};")
+            for (c, t), n in typ.items():
+                statements.append(
+                    f"INSERT INTO stats (cat,kind,name,n) VALUES ({q(c)},'type',{q(t)},{n}) "
+                    f"ON CONFLICT(cat,kind,name) DO UPDATE SET n = n + {n};")
+            for (c, g), n in age.items():
+                statements.append(
+                    f"INSERT INTO stats (cat,kind,name,n) VALUES ({q(c)},'age',{q(g)},{n}) "
+                    f"ON CONFLICT(cat,kind,name) DO UPDATE SET n = n + {n};")
+        else:
+            print('sync: no new ids, stats untouched')
 
     sql_path = os.path.join(ROOT, 'data', 'd1_sync.sql')
     with open(sql_path, 'w', encoding='utf-8') as f:

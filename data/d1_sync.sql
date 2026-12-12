@@ -4,5 +4,5 @@ INSERT OR REPLACE INTO works (id,cat,title,title_romaji,circle,circle_id,type,ty
 INSERT INTO works_fts (rowid, title, title_romaji, circle, tags, body) SELECT rowid, title, title_romaji, circle, tags, body FROM works WHERE id IN ('RJ001715','RJ001725','RJ001809');
 DELETE FROM stats;
 INSERT INTO stats (cat,kind,name,n) SELECT cat,'total','',count(*) FROM works GROUP BY cat;
-INSERT INTO stats (cat,kind,name,n) SELECT cat,'type',type,count(*) FROM works GROUP BY cat,type;
-INSERT INTO stats (cat,kind,name,n) SELECT cat,'age',age,count(*) FROM works GROUP BY cat,age;
+INSERT INTO stats (cat,kind,name,n) SELECT cat,'type',type,count(*) FROM works WHERE type IS NOT NULL GROUP BY cat,type;
+INSERT INTO stats (cat,kind,name,n) SELECT cat,'age',age,count(*) FROM works WHERE age IS NOT NULL GROUP BY cat,age;

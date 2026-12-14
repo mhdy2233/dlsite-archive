@@ -179,6 +179,14 @@ def main():
         print('sync: up to date, stats present')
         return 0
 
+    # Per-row HTTP is fine for the daily delta but would run for hours if D1
+    # were ever emptied (92k rows * ~0.6s). Refuse and point at the bulk path.
+    if len(files) > 2000:
+        print(f'sync: {len(files)} works missing from D1 - too many for per-row HTTP. '
+              'Seed with scripts/import_d1.py + wrangler d1 execute --file, then rerun.',
+              file=sys.stderr)
+        return 1
+
     ids = []
     statements = []
     parsed = []

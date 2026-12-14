@@ -142,7 +142,9 @@ def collect(since, force):
     rows = (r.get('result') or [{}])[0].get('results') or []
     have = {row['id'] for row in rows if row.get('id')}
     print(f'  d1 has {len(have)} ids, repo has {len(local)} details')
-    return [local[i] for i in local if i not in have]
+    missing = [local[i] for i in local if i not in have]
+    orphans = sorted(have - set(local))
+    return missing, orphans
 
 
 def main():
@@ -159,7 +161,7 @@ def main():
         except Exception:
             since = 0
 
-    files = collect(since, a.all)
+    files, orphans = collect(since, a.all)
     if a.limit:
         files = files[:a.limit]
     print(f'sync: {len(files)} works missing from D1')
@@ -173,7 +175,7 @@ def main():
     # stats is a cache table that can be left empty when its rebuild ran out
     # of quota. Heal it even when there is no works delta to apply.
     stat_n = first('SELECT count(*) n FROM stats').get('n', 0) or 0
-    if not files and stat_n:
+    if not files and stat_n and not orphans:
         print('sync: up to date, stats present')
         return 0
 
@@ -195,7 +197,7 @@ def main():
         ids.append(wid)
         parsed.append((cat, w))
 
-    if not ids and stat_n:
+    if not ids and stat_n and not orphans:
         print('sync: nothing usable')
         return 0
 
@@ -205,11 +207,23 @@ def main():
             'INSERT INTO works_fts (rowid, title, title_romaji, circle, tags, body) '
             f'SELECT rowid, title, title_romaji, circle, tags, body FROM works WHERE id IN ({id_list});')
 
+    # ---- drop rows whose detail is no longer in the repo (taken down on
+    # DLsite, or removed during a rebuild). Without this the Worker keeps
+    # listing them and every click 502s on a missing detail JSON.
+    if orphans:
+        print(f'sync: {len(orphans)} orphan rows to drop from D1')
+        orphan_list = ','.join(q(i) for i in orphans)
+        statements.append(
+            'INSERT INTO works_fts(works_fts, rowid, title, title_romaji, circle, tags, body) '
+            f"SELECT 'delete', rowid, title, title_romaji, circle, tags, body "
+            f'FROM works WHERE id IN ({orphan_list});')
+        statements.append(f'DELETE FROM works WHERE id IN ({orphan_list});')
+
     # ---- stats: a cache table for facet counts.
     # Never DELETE-then-INSERT: if the insert fails (daily quota) the table ends
     # up empty and every count on the site silently reads 0. Rebuild only when
     # it is actually empty, otherwise UPSERT the delta for genuinely new ids.
-    existing_n = stat_n
+    existing_n = stat_n if not orphans else 0
     if not existing_n:
         print('sync: stats empty -> full rebuild')
         statements += [

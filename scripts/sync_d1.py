@@ -163,8 +163,18 @@ def main():
     if a.limit:
         files = files[:a.limit]
     print(f'sync: {len(files)} works missing from D1')
-    if not files:
-        print('sync: nothing to do')
+
+    def first(sql):
+        r = d1(sql) or {}
+        res = (r.get('result') or [{}])[0]
+        rows = res.get('results') or []
+        return rows[0] if rows else {}
+
+    # stats is a cache table that can be left empty when its rebuild ran out
+    # of quota. Heal it even when there is no works delta to apply.
+    stat_n = first('SELECT count(*) n FROM stats').get('n', 0) or 0
+    if not files and stat_n:
+        print('sync: up to date, stats present')
         return 0
 
     ids = []
@@ -185,26 +195,21 @@ def main():
         ids.append(wid)
         parsed.append((cat, w))
 
-    if not ids:
+    if not ids and stat_n:
         print('sync: nothing usable')
         return 0
 
-    id_list = ','.join(q(i) for i in ids)
-    statements.append(
-        'INSERT INTO works_fts (rowid, title, title_romaji, circle, tags, body) '
-        f'SELECT rowid, title, title_romaji, circle, tags, body FROM works WHERE id IN ({id_list});')
+    if ids:
+        id_list = ','.join(q(i) for i in ids)
+        statements.append(
+            'INSERT INTO works_fts (rowid, title, title_romaji, circle, tags, body) '
+            f'SELECT rowid, title, title_romaji, circle, tags, body FROM works WHERE id IN ({id_list});')
 
     # ---- stats: a cache table for facet counts.
     # Never DELETE-then-INSERT: if the insert fails (daily quota) the table ends
     # up empty and every count on the site silently reads 0. Rebuild only when
     # it is actually empty, otherwise UPSERT the delta for genuinely new ids.
-    def first(sql):
-        r = d1(sql) or {}
-        res = (r.get('result') or [{}])[0]
-        rows = res.get('results') or []
-        return rows[0] if rows else {}
-
-    existing_n = first('SELECT count(*) n FROM stats').get('n', 0) or 0
+    existing_n = stat_n
     if not existing_n:
         print('sync: stats empty -> full rebuild')
         statements += [

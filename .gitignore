@@ -5,3 +5,4 @@ venv/
 *.part
 .DS_Store
 dist/
+data/d1_sync.sql

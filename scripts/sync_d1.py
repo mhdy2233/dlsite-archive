@@ -118,16 +118,31 @@ def d1(sql, retries=3):
 
 
 def collect(since, force):
-    found = []
+    """Decide what to sync by asking D1 what it already has.
+
+    mtime is useless in CI: actions/checkout rewrites every file's mtime to the
+    checkout time, so on every run all 92k details looked "changed" and the
+    whole works table was replayed (~460k row writes) until the daily quota
+    tripped - which is what burned 169k writes today.
+
+    D1's id list is 92k rows read per run (~11% of the daily read quota for six
+    runs) and can never be fooled by a fresh checkout.
+    """
+    local = {}
     for cat in ('game', 'audio'):
         wd = os.path.join(API_DIR, cat, 'works')
         if not os.path.isdir(wd):
             continue
         for p in glob.glob(os.path.join(wd, '*.json')):
-            if not force and os.path.getmtime(p) <= since:
-                continue
-            found.append((cat, p))
-    return found
+            local[os.path.basename(p)[:-5]] = (cat, p)
+    if force:
+        return list(local.values())
+
+    r = d1('SELECT id FROM works') or {}
+    rows = (r.get('result') or [{}])[0].get('results') or []
+    have = {row['id'] for row in rows if row.get('id')}
+    print(f'  d1 has {len(have)} ids, repo has {len(local)} details')
+    return [local[i] for i in local if i not in have]
 
 
 def main():
@@ -147,9 +162,9 @@ def main():
     files = collect(since, a.all)
     if a.limit:
         files = files[:a.limit]
-    when = time.strftime('%F %T', time.localtime(since)) if since else 'never'
-    print(f'sync: {len(files)} changed works (marker: {when})')
+    print(f'sync: {len(files)} works missing from D1')
     if not files:
+        print('sync: nothing to do')
         return 0
 
     ids = []

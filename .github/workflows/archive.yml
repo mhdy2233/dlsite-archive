@@ -49,7 +49,7 @@ jobs:
           set -o pipefail
           LIMIT="${{ github.event.inputs.limit || '50' }}"
           START="${{ github.event.inputs.start_page || '1' }}"
-          CATS="${{ github.event.inputs.categories || 'game' }}"
+          CATS="${{ github.event.inputs.categories || 'game,audio' }}"
           FLAGS=""
           if [ "${{ github.event.inputs.skip_vpn }}" = "true" ]; then FLAGS="--no-vpn"; fi
           rc=0
@@ -72,7 +72,7 @@ jobs:
             echo "-- ns routes --";     sudo ip netns exec dlsitevpn ip route 2>&1 | head -10
             echo "-- ns egress --";     sudo ip netns exec dlsitevpn curl -4 -sS --max-time 10 https://ipinfo.io/json 2>&1 | head -5
             echo "-- host tun --";      ip -brief link show tun0 2>&1 | head -3
-            echo "-- openvpn log --";   sudo tail -40 /var/lib/dlsite-vpn/openvpn.log 2>&1
+            echo "-- openvpn log --";   sudo tail -40 /tmp/dlsite-vpn/openvpn.log 2>&1
             echo "-- iptables --";      sudo iptables -S 2>&1 | head -15
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || true
@@ -110,19 +110,6 @@ jobs:
       - name: Build static site
         run: python3 scripts/build_site.py
 
-      - name: Sync new works to D1
-        # Keeps the Cloudflare Worker (D1) in step with the repo. Non-fatal: a
-        # failed sync must not lose the scrape, the next run retries.
-        env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          CLOUDFLARE_ACCOUNT_ID: a33c9d386f3cd7221306077a08ffaba9
-        run: |
-          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
-            echo "CLOUDFLARE_API_TOKEN secret not set - skipping D1 sync"
-          else
-            python3 scripts/sync_d1.py || echo "::warning::D1 sync failed, will retry next run"
-          fi
-
       - name: Commit
         run: |
           git config user.name  "dlsite-archive-bot"
@@ -147,6 +134,19 @@ jobs:
             TOTAL=$(echo "$STATS" | cut -d' ' -f2)
             git commit -m "archive: +${OK} works (total ${TOTAL}) [skip ci]"
             git push
+          fi
+
+      - name: Sync new works to D1
+        # Keeps the Cloudflare Worker (D1) in step with the repo. Non-fatal: a
+        # failed sync must not lose the scrape, the next run retries.
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: a33c9d386f3cd7221306077a08ffaba9
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
+            echo "CLOUDFLARE_API_TOKEN secret not set - skipping D1 sync"
+          else
+            python3 scripts/sync_d1.py || echo "::warning::D1 sync failed, will retry next run"
           fi
 
       - name: Summary

@@ -1,0 +1,188 @@
+run: 51865271563  Fri Dec 25 23:54:22 UTC 2026
+
+===== archive.log =====
+[vpn]   openvpn exited
+[vpn] trying 111.217.174.43:1896 tcp ping=3ms
+[vpn]   openvpn exited
+[vpn] trying 133.32.73.215:1428 tcp ping=3ms
+[vpn]   handshake/egress timeout
+[vpn] trying 220.146.2.46:1439 tcp ping=4ms
+[vpn]   openvpn exited
+[vpn] trying 106.168.227.14:1518 tcp ping=4ms
+[vpn]   openvpn exited
+[vpn] trying 180.53.88.29:1463 tcp ping=4ms
+[vpn]   openvpn exited
+[vpn] trying 58.95.141.223:1486 tcp ping=4ms
+[vpn]   openvpn exited
+[vpn] trying 119.241.87.168:1205 tcp ping=6ms
+[vpn]   openvpn exited
+[vpn] trying 182.170.182.222:1911 tcp ping=7ms
+[vpn]   openvpn exited
+[vpn] trying 180.63.127.109:1613 tcp ping=7ms
+[vpn]   openvpn exited
+[vpn] trying 111.89.100.253:1753 tcp ping=7ms
+[vpn]   openvpn exited
+[vpn] trying 219.100.37.88:443 tcp ping=8ms
+[vpn]   handshake/egress timeout
+[vpn] trying 219.100.37.202:443 tcp ping=8ms
+[vpn]   handshake/egress timeout
+[vpn] trying 219.100.37.96:443 tcp ping=8ms
+[vpn]   handshake/egress timeout
+[vpn] trying 219.100.37.97:443 tcp ping=10ms
+[vpn]   handshake/egress timeout
+[vpn] trying 219.100.37.7:443 tcp ping=10ms
+[vpn]   handshake/egress timeout
+[vpn] trying 60.92.3.220:1324 tcp ping=11ms
+[vpn]   openvpn exited
+[vpn] trying 219.100.37.189:443 tcp ping=11ms
+[vpn]   openvpn exited
+[vpn] trying 60.138.10.206:1239 tcp ping=11ms
+[vpn]   openvpn exited
+[vpn] trying 219.100.37.84:443 tcp ping=12ms
+[vpn]   handshake/egress timeout
+[vpn] trying 126.221.18.49:1634 tcp ping=14ms
+[vpn]   openvpn exited
+[vpn] trying 219.100.37.183:443 tcp ping=15ms
+[vpn]   handshake/egress timeout
+[vpn] trying 219.100.37.87:443 tcp ping=15ms
+[vpn]   openvpn exited
+[vpn] netns removed
+Traceback (most recent call last):
+  File "/home/runner/work/dlsite-archive/dlsite-archive/scripts/run.py", line 161, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/runner/work/dlsite-archive/dlsite-archive/scripts/run.py", line 84, in main
+    node, info, mode = vpngate.connect()
+                       ~~~~~~~~~~~~~~~^^
+  File "/home/runner/work/dlsite-archive/dlsite-archive/scripts/vpngate.py", line 263, in connect
+    raise RuntimeError("no working JP node")
+RuntimeError: no working JP node
+[scrape] [audio] already archived: 66163 works
+[vpn] netns dlsitevpn up (10.201.0.1 <-> 10.201.0.2, nat via eth0)
+[vpn] 44 JP candidates, trying up to 25
+[vpn] trying 39.110.155.139:1977 tcp ping=2ms
+[vpn]   openvpn exited
+[vpn] trying 223.132.252.176:1551 tcp ping=2ms
+[vpn]   openvpn exited
+[vpn] trying 218.221.211.25:1921 tcp ping=2ms
+[vpn]   openvpn exited
+[vpn] trying 111.217.174.43:1896 tcp ping=3ms
+[vpn]   openvpn exited
+[vpn] trying 133.32.73.215:1428 tcp ping=3ms
+[vpn]   handshake/egress timeout
+[vpn] trying 220.146.2.46:1439 tcp ping=4ms
+[vpn]   openvpn exited
+[vpn] trying 106.168.227.14:1518 tcp ping=4ms
+[vpn]   openvpn exited
+[vpn] trying 180.53.88.29:1463 tcp ping=4ms
+[vpn]   openvpn exited
+[vpn] trying 58.95.141.223:1486 tcp ping=4ms
+[vpn]   openvpn exited
+[vpn] trying 119.241.87.168:1205 tcp ping=6ms
+[vpn]   openvpn exited
+[vpn] trying 182.170.182.222:1911 tcp ping=7ms
+[vpn]   openvpn exited
+[vpn] trying 180.63.127.109:1613 tcp ping=7ms
+[vpn]   openvpn exited
+[vpn] trying 111.89.100.253:1753 tcp ping=7ms
+[vpn]   openvpn exited
+[vpn] trying 219.100.37.88:443 tcp ping=8ms
+[vpn]   openvpn exited
+[vpn] trying 219.100.37.202:443 tcp ping=8ms
+[vpn]   openvpn exited
+[vpn] trying 219.100.37.96:443 tcp ping=8ms
+[vpn]   openvpn exited
+[vpn] trying 219.100.37.97:443 tcp ping=10ms
+[vpn]   handshake/egress timeout
+[vpn] trying 219.100.37.7:443 tcp ping=10ms
+[vpn]   handshake/egress timeout
+[vpn] trying 60.92.3.220:1324 tcp ping=11ms
+[vpn]   openvpn exited
+[vpn] trying 219.100.37.189:443 tcp ping=11ms
+[vpn]   handshake/egress timeout
+[vpn] trying 60.138.10.206:1239 tcp ping=11ms
+[vpn]   openvpn exited
+[vpn] trying 219.100.37.84:443 tcp ping=12ms
+[vpn]   handshake/egress timeout
+[vpn] trying 126.221.18.49:1634 tcp ping=14ms
+[vpn]   openvpn exited
+[vpn] trying 219.100.37.183:443 tcp ping=15ms
+[vpn]   handshake/egress timeout
+[vpn] trying 219.100.37.87:443 tcp ping=15ms
+[vpn]   handshake/egress timeout
+[vpn] netns removed
+Traceback (most recent call last):
+  File "/home/runner/work/dlsite-archive/dlsite-archive/scripts/run.py", line 161, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/runner/work/dlsite-archive/dlsite-archive/scripts/run.py", line 84, in main
+    node, info, mode = vpngate.connect()
+                       ~~~~~~~~~~~~~~~^^
+  File "/home/runner/work/dlsite-archive/dlsite-archive/scripts/vpngate.py", line 263, in connect
+    raise RuntimeError("no working JP node")
+RuntimeError: no working JP node
+
+===== netns =====
+
+===== tun0 (host) =====
+Device "tun0" does not exist.
+
+===== openvpn =====
+2026-12-25 23:53:55 Note: cipher 'AES-128-CBC' in --data-ciphers is not supported by ovpn-dco, disabling data channel offload.
+2026-12-25 23:53:55 NOTE: --mute triggered...
+2026-12-25 23:53:55 5 variation(s) on previous 5 message(s) suppressed by --mute
+2026-12-25 23:53:55 Socket Buffers: R=[131072->131072] S=[16384->16384]
+2026-12-25 23:53:55 Attempting to establish TCP connection with [AF_INET]219.100.37.87:443
+2026-12-25 23:53:55 NOTE: --mute triggered...
+2026-12-25 23:53:55 3 variation(s) on previous 5 message(s) suppressed by --mute
+2026-12-25 23:53:55 TLS: Initial packet from [AF_INET]219.100.37.87:443, sid=516c03f8 8f5f915f
+2026-12-25 23:53:55 NOTE: --mute triggered...
+2026-12-25 23:53:56 5 variation(s) on previous 5 message(s) suppressed by --mute
+2026-12-25 23:53:56 [opengw.net] Peer Connection Initiated with [AF_INET]219.100.37.87:443
+2026-12-25 23:53:56 TLS: move_session: dest=TM_ACTIVE src=TM_INITIAL reinit_src=1
+2026-12-25 23:53:56 NOTE: --mute triggered...
+2026-12-25 23:53:57 1 variation(s) on previous 5 message(s) suppressed by --mute
+2026-12-25 23:53:57 SENT CONTROL [opengw.net]: 'PUSH_REQUEST' (status=1)
+2026-12-25 23:53:59 NOTE: --mute triggered...
+2026-12-25 23:53:59 3 variation(s) on previous 5 message(s) suppressed by --mute
+2026-12-25 23:53:59 WARNING: You have specified redirect-gateway and redirect-private at the same time (or the same option multiple times). This is not well supported and may lead to unexpected results
+2026-12-25 23:53:59 OPTIONS IMPORT: --ifconfig/up options modified
+2026-12-25 23:53:59 NOTE: --mute triggered...
+2026-12-25 23:53:59 2 variation(s) on previous 5 message(s) suppressed by --mute
+2026-12-25 23:53:59 Using peer cipher 'AES-128-CBC'
+2026-12-25 23:53:59 net_route_v4_best_gw query: dst 0.0.0.0
+2026-12-25 23:53:59 NOTE: --mute triggered...
+2026-12-25 23:53:59 12 variation(s) on previous 5 message(s) suppressed by --mute
+2026-12-25 23:53:59 Data Channel: cipher 'AES-128-CBC', auth 'SHA1'
+2026-12-25 23:53:59 NOTE: --mute triggered...
+2026-12-25 23:54:18 1 variation(s) on previous 5 message(s) suppressed by --mute
+2026-12-25 23:54:18 event_wait : Interrupted system call (fd=-1,code=4)
+2026-12-25 23:54:18 net_route_v4_del: 219.100.37.87/32 via 10.201.0.1 dev [NULL] table 0 metric -1
+2026-12-25 23:54:18 NOTE: --mute triggered...
+2026-12-25 23:54:18 2 variation(s) on previous 5 message(s) suppressed by --mute
+2026-12-25 23:54:18 Closing tun/tap interface
+2026-12-25 23:54:18 net_addr_ptp_v4_del: 10.238.3.21 dev tun0
+2026-12-25 23:54:19 NOTE: --mute triggered...
+
+===== iptables =====
+-P INPUT ACCEPT
+-P FORWARD DROP
+-P OUTPUT ACCEPT
+-N DOCKER
+-N DOCKER-BRIDGE
+-N DOCKER-CT
+-N DOCKER-FORWARD
+-N DOCKER-INTERNAL
+-N DOCKER-USER
+-A FORWARD -j DOCKER-USER
+-A FORWARD -j DOCKER-FORWARD
+-A DOCKER ! -i docker0 -o docker0 -j DROP
+-A DOCKER-BRIDGE -o docker0 -j DOCKER
+-A DOCKER-CT -o docker0 -m conntrack --ctstate RELATED,ESTABLISHED -j ACCEPT
+-A DOCKER-FORWARD -j DOCKER-CT
+-A DOCKER-FORWARD -j DOCKER-INTERNAL
+-A DOCKER-FORWARD -j DOCKER-BRIDGE
+-A DOCKER-FORWARD -i docker0 -j ACCEPT
+
+===== capabilities =====
+crw-rw-rw- 1 root root 10, 200 Dec 25 23:36 /dev/net/tun

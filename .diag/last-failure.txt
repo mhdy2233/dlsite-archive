@@ -1,0 +1,174 @@
+run: 51979885686  Sat Dec 26 17:11:43 UTC 2026
+
+===== archive.log =====
+[scrape] [game] already archived: 26700 works
+[vpn] netns dlsitevpn up (10.201.0.1 <-> 10.201.0.2, nat via eth0)
+[vpn] 59 JP candidates, trying up to 25
+[vpn] trying 121.87.94.200:1548 tcp ping=1ms
+[vpn]   openvpn exited
+[vpn] trying 58.87.159.114:1276 tcp ping=1ms
+[vpn]   openvpn exited
+[vpn] trying 111.99.88.67:1756 tcp ping=2ms
+[vpn]   openvpn exited
+[vpn] trying 101.141.69.95:1960 tcp ping=3ms
+[vpn]   connected: 101.141.69.95 Kobe AS17511 OPTAGE Inc.
+[scrape] egress [netns]: 101.141.69.95 Kobe
+[scrape] page 1/1238: 30 ids, 19 new (total 19)
+[scrape] page 2/1238: 30 ids, 0 new (total 19)
+[scrape] all ids already archived - stopping
+[scrape] [game] 19 ids to fetch
+[scrape]   RJ01812176 FAIL no nuxt payload
+[scrape]   RJ01812050 ok  cdn (50.9s) 蟲都クラーナ ―サルベージ・ストーリーズ―【探索・救助・脱出ゲームブック】
+[scrape]   RJ01811970 FAIL no nuxt payload
+[scrape]   RJ01811799 ok  cdn (53.6s) 生意気な後輩をカードバトルでわからせる
+[scrape]   RJ01811397 FAIL no nuxt payload
+[scrape]   RJ01811144 ok  cdn (52.3s) 元魔王の便利屋さん
+[scrape]   RJ01811038 FAIL no nuxt payload
+[scrape]   RJ01810829 ok  cdn (24.3s) 雨宿りの館～異界の文字と訪問者～
+[scrape]   RJ01810607 ok  cdn (37.7s) 夜明け前のシスター ～最後の扉が破られるまで～
+[scrape]   RJ01809119 ok  cdn (14.9s) ムツミのダンジョンRPG
+[scrape]   RJ01808008 ok  cdn (58.3s) へるめす4タイトルスペシャルセット！
+[scrape]   RJ01806304 ok  cdn (58.0s) 推して沸かせ！銭湯アイドル ～ご当地アイドル育成計画～
+[scrape]   RJ01805835 FAIL no nuxt payload
+[scrape]   RJ01796466 ok  cdn (54.3s) 池袋セクサロイド女学園 Ci-en DLC
+[scrape]   RJ01796287 FAIL no nuxt payload
+[scrape]   RJ01796121 FAIL no nuxt payload
+[scrape]   RJ01795995 FAIL no nuxt payload
+[scrape]   RJ01738125 ok  cdn (49.1s) 露出命令！
+[scrape]   RJ01737360 ok  cdn (20.6s) ジト目のダウナー娘なら頼めばなんでもやらせてくれるので、リフレの練習台になっ
+[scrape] [game] done: 11 ok / 8 failed, total 26711
+[vpn] netns removed
+[scrape] tunnel down
+[scrape] [audio] already archived: 66183 works
+[vpn] netns dlsitevpn up (10.201.0.1 <-> 10.201.0.2, nat via eth0)
+[vpn] 45 JP candidates, trying up to 25
+[vpn] trying 112.70.167.96:1792 tcp ping=1ms
+[vpn]   openvpn exited
+[vpn] trying 219.104.84.18:1926 tcp ping=1ms
+[vpn]   openvpn exited
+[vpn] trying 133.114.90.172:1632 tcp ping=2ms
+[vpn]   openvpn exited
+[vpn] trying 126.93.77.59:1659 tcp ping=3ms
+[vpn]   openvpn exited
+[vpn] trying 122.210.82.161:1556 tcp ping=3ms
+[vpn]   openvpn exited
+[vpn] trying 126.227.247.136:1803 tcp ping=4ms
+[vpn]   connected: 126.227.247.136 Tokyo AS17676 SoftBank Corp.
+[scrape] egress [netns]: 126.227.247.136 Tokyo
+[scrape] page 1/2688: 30 ids, 30 new (total 30)
+[scrape] page 2/2688: 30 ids, 14 new (total 44)
+[scrape] page 3/2688: 30 ids, 0 new (total 44)
+[scrape] all ids already archived - stopping
+[scrape] [audio] 44 ids to fetch
+[scrape]   RJ01812194 ok  cdn (1.5s) 耳かき処「よるみみ」1号店 ～はじめてのお客様、緊張してますね?店長の膝枕耳
+[scrape]   RJ01812192 ok  cdn (1.5s) 【年下に罵倒されて興奮してるの、きっも♡】メ○ガキ後輩に耳元で囁かれまくって
+[scrape]   RJ01812174 ok  cdn (1.5s) 【足コキ射精管理】言われるがまま寸止めカウントダウン
+[scrape]   RJ01812172 ok  cdn (1.5s) 雨宿りの喫茶店、閉店後の囁きカウンターで耳舐めされちゃう♡ 店主の囁きだけで
+[scrape]   RJ01812140 ok  cdn (1.4s) 真夜中の本屋、閉店後の囁き席で耳奥まで読まれちゃう♡ 店主の囁きと耳舐めでと
+[scrape]   RJ01812133 ok  cdn (1.4s) 【乳首開発×世話焼きな彼女】「背中のついでに、胸も塗るね」お風呂上がりの保湿
+[scrape]   RJ01812131 ok  cdn (1.5s) 【耳舐め特化×無口でクールな年上彼女が耳元だけ饒舌】耳舐め手コキから騎乗位と
+[scrape]   RJ01812077 ok  cdn (1.5s) 真夜中怪談 朗読音声パック Vol.1【第1話〜第4話・全44分】
+[scrape]   RJ01812057 ok  cdn (1.4s) 【初めての潮チャレンジ】Gスポット責めの新しいおもちゃで合法レ○プされまくる
+[scrape]   RJ01812056 ok  cdn (1.3s) 山あいの温泉宿、夜の囁き処で耳舐めされちゃう♡ 湯けむりの向こうの囁きだけで
+[scrape]   RJ01812025 ok  cdn (1.3s) 深夜の囁きサロン、耳奥までほぐす囁きコース♡ 膝枕の耳かきと耳舐めでとろけき
+[scrape]   RJ01812011 ok  cdn (1.2s) 先輩彼女の添い寝看病、冷たい耳舐めで甘やかされて♡ 熱でぼんやりする頭に囁か
+[scrape]   RJ01812008 ok  cdn (1.3s) 【手コキ特化×焦らし上手な彼女】「エンドロールまで、いっちゃだめ」映画の夜、
+[scrape]   RJ01811992 ok  cdn (1.2s) 雪の夜、同棲彼女の腕枕で耳舐めされちゃう♡ 湯上がりの温もりと囁きで2回射精
+[scrape]   RJ01811775 ok  cdn (1.4s) 【乳首開発×読み聞かせ上手な彼女】「声がでたら、そこに栞をはさみます」眠れな
+[scrape]   RJ01811560 ok  cdn (1.2s) 【手コキ特化×ご褒美上手な彼女】「一週間、ちゃんと我慢できた?」約束を守った
+[scrape]   RJ01811381 ok  cdn (1.2s) 愛する正室リリィとあの恋を思い出して
+[scrape]   RJ01811368 ok  cdn (1.2s) 【耳舐め特化×ないしょ話が好きな彼女】「声をだしたら、お隣に聞こえちゃいます
+[scrape]   RJ01811321 ok  cdn (1.3s) 【耳元淫語×オイル手コキ×中出し×射精5回】清楚な推しのASMR配信者は爆乳
+[scrape]   RJ01811312 ok  cdn (1.2s) 【足コキ射精管理】許可はモカが決める、寸止めカウントダウン
+[scrape]   RJ01811228 ok  cdn (1.2s) 耳かき処「よるみみ」1号店 ～今日は誕生日なんでしょ?店長の膝枕耳かきと耳舐
+[scrape]   RJ01810802 ok  cdn (1.3s) 両耳同時責め催○ ～ダウナー管理人と小悪魔○リの両乳首開発×手コキ射精管理～
+[scrape]   RJ01810528 ok  cdn (1.3s) 【片思いのクラスメイトのラブラブ濃厚Hな56分♡】声優様“オナサポ”の時間で
+[scrape]   RJ01810167 ok  cdn (1.1s) 【マゾ向けオナサポ♡】いじわる王女様の段階式・射精管理プログラム～ゆっくり、
+[scrape]   RJ01809895 ok  cdn (1.1s) フレッフレッちんぽ！超爆乳マンビラ剛毛おまんこ妹アヤネのどっぴゅんチアガール
+[scrape]   RJ01808481 ok  cdn (1.3s) 初登場!! 人気声優「宮村ゆり」に、電動乳首オナニーしながら濃厚精液を吐き出
+[scrape]   RJ01808382 ok  cdn (1.3s) 【宮内りるる】2穴4点攻め飲酒オナニー連続絶頂！尻穴ローター挿入アナル攻め！
+[scrape]   RJ01807515 ok  cdn (1.3s) 【ずーっと110円！お姉ちゃんハーレム】ぼくは女子校みんなの赤ちゃん。クラス
+[scrape]   RJ01805518 ok  cdn (1.2s) 「お姉ちゃんの旦那、もらっちゃうね」妻が眠る夫婦の寝室で義妹に寝取られ中出し
+[scrape]   RJ01805017 ok  cdn (1.1s) 【ドM向け×逆アナル×射精管理】事務的ふたなりエルフのメイド長に「夜のお世話
+[scrape]   RJ01804238 ok  cdn (1.2s) ナノカトランス 〜7日目まで、解放なし。管理者を選べる4パターン射精管理催○
+[scrape]   RJ01802318 ok  cdn (1.2s) 【むわっと汗だく】交尾実況中継！Kカップむっつり姉妹～視姦されながらパンツの
+[scrape]   RJ01800632 ok  cdn (1.2s) 雨宿りの待合室で気になってたあの子と内緒のイチャあま交尾♡止まらない好き好き
+[scrape]   RJ01799351 ok  cdn (1.2s) 【触手寄生×脳支配】穢された誇り♡孤高の魔法少女に触手侵食、脳&体を強○改造
+[scrape]   RJ01792261 ok  cdn (1.4s) 【4周年企画第四弾】みんなで孕みたい妻達とチン媚び新婚ハーレム～ハメてる横か
+[scrape]   RJ01783358 ok  cdn (1.3s) 【ヤンデレ|ドS】ヤンデレネクロマンサーの捻じれて歪んだ愛がヤバすぎる…
+[scrape]   RJ01783294 ok  cdn (1.2s) [ドラゴン娘❎不遜えっち❎純愛ストーリー]龍隣記 廻終 〜ちょっと偉そうなド
+[scrape]   RJ01783002 ok  cdn (1.3s) でかちん主義ギャルがあなたの相性100点ちんぽに堕ちるまで～体の相性なんて認
+[scrape]   RJ01781781 ok  cdn (1.5s) ✅早期購入特典✅女だらけのエルフの里で抱かれて嗅がれて孕みたがられて♡〜あな
+[scrape]   RJ01780190 ok  cdn (1.2s) 【安眠ASMR】精霊介護~Spirit“s” lullaby~【コンプリート
+[scrape]   RJ01772469 ok  cdn (1.1s) 【おいでバブちゃん♡】甘やかしバブみギャル【超溺愛おぎゃらせギャルに赤ちゃん
+[scrape]   RJ01767887 ok  cdn (1.2s) ギャルママの『ダーリンには内緒ね?』がやばすぎる
+[scrape]   RJ01754927 ok  cdn (1.3s) 【オホ声】推すとイク!～巨乳アイドルを潮吹き乳首ボタン開発する話～
+[scrape]   RJ01707467 ok  cdn (1.1s) 【全編3P✨2.5時間】陽キャ&ダウナーの爆乳1軍ギャルJK2人を泊めたら大
+[scrape] [audio] done: 44 ok / 0 failed, total 66227
+[vpn] netns removed
+[scrape] tunnel down
+
+===== netns =====
+
+===== tun0 (host) =====
+Device "tun0" does not exist.
+
+===== openvpn =====
+2026-12-26 17:11:20 Note: cipher 'AES-128-CBC' in --data-ciphers is not supported by ovpn-dco, disabling data channel offload.
+2026-12-26 17:11:20 NOTE: --mute triggered...
+2026-12-26 17:11:20 5 variation(s) on previous 5 message(s) suppressed by --mute
+2026-12-26 17:11:20 Socket Buffers: R=[131072->131072] S=[16384->16384]
+2026-12-26 17:11:20 Attempting to establish TCP connection with [AF_INET]126.227.247.136:1803
+2026-12-26 17:11:20 NOTE: --mute triggered...
+2026-12-26 17:11:21 3 variation(s) on previous 5 message(s) suppressed by --mute
+2026-12-26 17:11:21 TLS: Initial packet from [AF_INET]126.227.247.136:1803, sid=077dc833 6bf20ac4
+2026-12-26 17:11:21 NOTE: --mute triggered...
+2026-12-26 17:11:22 5 variation(s) on previous 5 message(s) suppressed by --mute
+2026-12-26 17:11:22 [opengw.net] Peer Connection Initiated with [AF_INET]126.227.247.136:1803
+2026-12-26 17:11:22 TLS: move_session: dest=TM_ACTIVE src=TM_INITIAL reinit_src=1
+2026-12-26 17:11:22 NOTE: --mute triggered...
+2026-12-26 17:11:23 1 variation(s) on previous 5 message(s) suppressed by --mute
+2026-12-26 17:11:23 SENT CONTROL [opengw.net]: 'PUSH_REQUEST' (status=1)
+2026-12-26 17:11:23 NOTE: --mute triggered...
+2026-12-26 17:11:23 3 variation(s) on previous 5 message(s) suppressed by --mute
+2026-12-26 17:11:23 WARNING: You have specified redirect-gateway and redirect-private at the same time (or the same option multiple times). This is not well supported and may lead to unexpected results
+2026-12-26 17:11:23 OPTIONS IMPORT: --ifconfig/up options modified
+2026-12-26 17:11:23 NOTE: --mute triggered...
+2026-12-26 17:11:23 2 variation(s) on previous 5 message(s) suppressed by --mute
+2026-12-26 17:11:23 Using peer cipher 'AES-128-CBC'
+2026-12-26 17:11:23 net_route_v4_best_gw query: dst 0.0.0.0
+2026-12-26 17:11:23 NOTE: --mute triggered...
+2026-12-26 17:11:23 12 variation(s) on previous 5 message(s) suppressed by --mute
+2026-12-26 17:11:23 Data Channel: cipher 'AES-128-CBC', auth 'SHA1'
+2026-12-26 17:11:23 NOTE: --mute triggered...
+2026-12-26 17:11:40 1 variation(s) on previous 5 message(s) suppressed by --mute
+2026-12-26 17:11:40 event_wait : Interrupted system call (fd=-1,code=4)
+2026-12-26 17:11:40 net_route_v4_del: 126.227.247.136/32 via 10.201.0.1 dev [NULL] table 0 metric -1
+2026-12-26 17:11:40 NOTE: --mute triggered...
+2026-12-26 17:11:40 2 variation(s) on previous 5 message(s) suppressed by --mute
+2026-12-26 17:11:40 Closing tun/tap interface
+2026-12-26 17:11:40 net_addr_ptp_v4_del: 10.211.1.149 dev tun0
+2026-12-26 17:11:40 NOTE: --mute triggered...
+
+===== iptables =====
+-P INPUT ACCEPT
+-P FORWARD DROP
+-P OUTPUT ACCEPT
+-N DOCKER
+-N DOCKER-BRIDGE
+-N DOCKER-CT
+-N DOCKER-FORWARD
+-N DOCKER-INTERNAL
+-N DOCKER-USER
+-A FORWARD -j DOCKER-USER
+-A FORWARD -j DOCKER-FORWARD
+-A DOCKER ! -i docker0 -o docker0 -j DROP
+-A DOCKER-BRIDGE -o docker0 -j DOCKER
+-A DOCKER-CT -o docker0 -m conntrack --ctstate RELATED,ESTABLISHED -j ACCEPT
+-A DOCKER-FORWARD -j DOCKER-CT
+-A DOCKER-FORWARD -j DOCKER-INTERNAL
+-A DOCKER-FORWARD -j DOCKER-BRIDGE
+-A DOCKER-FORWARD -i docker0 -j ACCEPT
+
+===== capabilities =====
+crw-rw-rw- 1 root root 10, 200 Dec 26 17:03 /dev/net/tun
